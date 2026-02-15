@@ -1,0 +1,24 @@
+CMA:
+  sheet_name: "Standard- Rates"  
+  origin_port_col: "POL"
+  destination_port_col: "POD"
+  size_col_map:
+    20GP: "20GP"
+    40GP: "40ST"
+    40HC: "40HC"
+  charges_col: "charge section"
+  currency_col: "currency"
+  validity_cols:
+    from: "Valid from"
+    to: "Valid to"
+  charge_basis_col: "Per Unit/BL"
+  charge_leg_col: "charges_leg"
+  remarks_col: "remarks"
+  carrier_col: "Quotation Reference"
+  port_mapping:
+    allow_multiple: true
+    delimiter: "=;"
+  ignore_blank_charges: true
+  static_values:
+    charge_basis: "Per Container"
+    default_currency: "USD"

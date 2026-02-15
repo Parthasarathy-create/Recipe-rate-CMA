@@ -1,0 +1,1239 @@
+raw_value,label
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+678,20GP
+842,40GP
+842,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+L4,charges_leg
+terminal_gate_ou,charges
+per equipment,basis
+32,20GP
+32,40GP
+32,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+L4,charges_leg
+lift_on_lift_off_destination,charges
+per equipment,basis
+25,20GP
+25,40GP
+25,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+MECUS0000009,contract_number
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+408,20GP
+434,40GP
+434,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+MECUS0000009,contract_number
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+408,20GP
+536,40GP
+536,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+MECUS0000009,contract_number
+L4,charges_leg
+destination_terminal_handling_charges,charges
+per equipment,basis
+650,20GP
+1000,40GP
+1000,40HC
+QAR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+MECUS0000009,contract_number
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+306,20GP
+332,40GP
+332,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+MECUS0000009,contract_number
+L4,charges_leg
+destination_terminal_handling_charges,charges
+per equipment,basis
+732,20GP
+1095,40GP
+1095,40HC
+AED,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+MECUS0000009,contract_number
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+1214,20GP
+1454,40GP
+1454,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+678,20GP
+842,40GP
+842,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+terminal_gate_out,charges
+per equipment,basis
+32,20GP
+32,40GP
+32,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+lift_on_lift_off_destination,charges
+per equipment,basis
+25,20GP
+25,40GP
+25,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+SAJED,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+408,20GP
+434,40GP
+434,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEJEA,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+408,20GP
+536,40GP
+536,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+destination_terminal_handling_charges,charges
+per equipment,basis
+650,20GP
+1000,40GP
+1000,40HC
+QAR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+QAHMD,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security,Extra risk coverage surcharge - destination",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+306,20GP
+332,40GP
+332,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+destination_terminal_handling_charges,charges
+per equipment,basis
+732,20GP
+1095,40GP
+1095,40HC
+AED,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+AEKHL=;AEAUH,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Bunker surcharge NOS,Ocean Carrier-Intl Ship & port Facility Security",inclusions
+"1. Subject to additional carrier standard origin and destination charges.
+2. Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS
+3. Rates valid for legal weight for the origin and destination
+
+Free Time: 14 DAYS COMBINED at orgin 
+                         12 DAYS COMBINED at Destination",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+1214,20GP
+1454,40GP
+1454,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+10,20GP
+20,40GP
+20,40HC
+USD,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+energy_transition_surcharge,charges
+per equipment,basis
+98,20GP
+196,40GP
+196,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITGOA,origin_port
+JOAQB,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-15 00:00:00,start_date
+2025-07-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+HAZARDOUS charges 20GP - USD 150 / 40GP,40HC - USD 250
+             
+
+FREE TIME:  Origin combined for 12days  for FAK and 7  days for HAZARDOUS.
+                          Destination combined for 12 days for FAK and 12 days 20GP / 15 days 40GP for HAZARDOUS",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+565,20GP
+1080,40GP
+1080,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+dangerous_goods_additional,charges
+per equipment,basis
+150,20GP
+250,40GP
+250,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+FREE TIME:  Origin combined for 12days  for FAK and 7  days for HAZARDOUS.
+                          Destination combined for 12 days for FAK and 12 days 20GP / 15 days 40GP for HAZARDOUS",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+565,20GP
+1080,40GP
+1080,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+HAZARDOUS charges 20GP - USD 150 / 40GP,40HC - USD 250
+
+FREE TIME:  Origin combined for 12 days  for FAK and 7  days for HAZARDOUS.
+                          Destination combined for 12 days for FAK and 12 days 20GP / 15 days 40GP for HAZARDOUS",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+565,20GP
+1080,40GP
+1080,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+dangerous_goods_additional,charges
+per equipment,basis
+150,20GP
+250,40GP
+250,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+FREE TIME:  Origin combined for 12 days  for FAK and 7  days for HAZARDOUS.
+                          Destination combined for 12 days for FAK and 12 days 20GP / 15 days 40GP for HAZARDOUS",remarks
+L3,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+5650,20GP
+1080,40GP
+1080,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+HAZARDOUS charges 20GP - USD 75 / 40GP,40HC - USD 75
+               
+
+FREE TIME:  Origin combined for 12 days for FAK and 7 days for HAZARDOUS.
+                          Destination combined for 6 days for FAK and 5 days for HAZARDOUS",remarks
+L2,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+155,20GP
+255,40GP
+255,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+dangerous_goods_additional,charges
+per equipment,basis
+75,20GP
+75,40GP
+75,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+LCL,internal_remarks
+"Ocean Carrier-Intl Ship & port Facility Security,Energy Transition Surcharge",inclusions
+"1.Subject to additional carrier standard origin and destination charges.
+2.Any additional surcharges (eg: PSS, Congestion, War Risk, etc.)coming from the carrier are VATOS.
+3.Rates valid for legal weight for the origin and destination.
+
+FREE TIME:  Origin combined for 12 days for FAK and 7 days for HAZARDOUS.
+                          Destination combined for 6 days for FAK and 5 days for HAZARDOUS",remarks
+L2,charges_leg
+basic_ocean_freight,charges
+per equipment,basis
+155,20GP
+255,40GP
+255,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+bunker_surcharge,charges
+per equipment,basis
+112,20GP
+224,40GP
+224,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L3,charges_leg
+low_sulphur_surcharge,charges
+per equipment,basis
+35,20GP
+70,40GP
+70,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_prepaid,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L4,charges_leg
+co2_reduction,charges
+per equipment,basis
+46,20GP
+92,40GP
+92,40HC
+USD,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+DZALG,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITSPE,origin_port
+DZALG,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+HAZARDOUS,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
+ITGOA,origin_port
+EGALY,destination_port
+FAK,cargo_type
+MECUS0000009,contract_number
+L2,charges_leg
+origin_terminal_handling_charge_othc,charges
+per equipment,basis
+215,20GP
+215,40GP
+215,40HC
+EUR,currency
+2025-07-14 00:00:00,start_date
+2025-08-31 00:00:00,expiry_date
